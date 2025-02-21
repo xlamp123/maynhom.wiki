@@ -59,7 +59,7 @@ Liên hệ ngay [0378.966.933](tel:0378966933) để được tư vấn và nh�
 Lời khuyên
 Để đảm bảo an toàn và hiệu quả, hãy đọc kỹ hướng dẫn sử dụng máy cắt nhôm trước khi vận hành.
 Thường xuyên bảo trì, vệ sinh máy để kéo dài tuổi thọ.
-Nếu có bất kỳ thắc mắc nào, hãy liên hệ với Eurostar qua số điện thoại 0378.966.933 để được tư vấn và hỗ trợ.
+Nếu có bất kỳ thắc mắc nào, hãy liên hệ với Eurostar qua số điện thoại [0378.966.933](tel:0378966933) để được tư vấn và hỗ trợ.
 Hy vọng những thông tin trên sẽ giúp bạn có thêm kiến thức và kinh nghiệm để lựa chọn được chiếc máy cắt nhôm tấm 3 trong 1 phù hợp nhất với nhu cầu của mình. Chúc bạn thành công!
 
 
